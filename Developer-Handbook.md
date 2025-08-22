@@ -13,12 +13,19 @@
 * Counts number of Effects the player has and stores it in `V[0039:Effect Count]`
 * Called every time the player is granted an Effect
 
+### 0011-0050: Effect CEs
+* Called every time the respective switch is enabled
+
 ## Switches
-### 0001 - 0020: Local Switches
+### 0001-0020: Local Switches
 * Switches that any map can use, reset with `CE[0062:[P] Map transition]`
 
+### 0021: Player is Moving
+* Set to ON when the player is not aligned with a tile (Calculated in CE[])
+* **!! DO NOT SET THIS MANUALLY !!**
+
 ## Variables
-## 0001 - 0020: Local Variables
+### 0001-0020: Local Variables
 * Variables that any map can use, reset with `CE[0062:[P] Map transition]`
 
 ### 0027: Current Effect
@@ -34,5 +41,5 @@
 * The amount of Effects the player has
 
 ## String Variables
-### 0001 - 0020: Local String Variables
+### 0001-0020: Local String Variables
 * String Variables that any map can use, reset with `CE[0062:[P] Map transition]`
