@@ -7,6 +7,8 @@ Thanks to Proton for the guide
 * Save the file in `..\System\` and name your file `system_XXX` (replace `XXX` with the ID of your Menu Theme (3, for example)
 
 ### Creating your Menu Theme's menubox image
+<img width="1792" height="256" alt="menubox_guide" src="https://github.com/user-attachments/assets/d0d4950d-d622-4bce-adbb-7a806f89ab4b" />
+
 * Create a `224x32` image or copy a `menubox_get` image from your `..\Picture\` folder
 * Save the file in `..\Picture\` and name your file `menubox_get_XXX` (replace `XXX` with the ID of your Menu Theme)
 * Copy the `Tiled 32x32` section from your system graphic and paste it all across the image
