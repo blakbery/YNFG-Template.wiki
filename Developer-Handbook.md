@@ -1,4 +1,5 @@
-## Common Events
+# Common Events
+## [E] Effect Logic
 ### 0002: [E] Equip
 * Equips an effect based on the value of `V[0027:Current Effect]`
 * Called every time an Effect is equipped, can be manually called to force the player to equip an Effect
@@ -13,10 +14,11 @@
 * Counts number of Effects the player has and stores it in `V[0039:Effect Count]`
 * Called every time the player is granted an Effect
 
-### 0011-0050: Effect CEs
+## [e] Effects
+### 0011-0050: [e] Effect CEs
 * Called every time the respective switch is enabled
 
-## Switches
+# Switches
 ### 0001-0020: Local Switches
 * Switches that any map can use, reset with `CE[0062:[P] Map transition]`
 
@@ -62,7 +64,7 @@
 * Set these switches to ON in the seat event before calling `CE[]` to allow the player to sit from those angles
 * Automatically set to off when standing up from the seat
 
-## Variables
+# Variables
 ### 0001-0020: Local Variables
 * Variables that any map can use, reset with `CE[0062:[P] Map transition]`
 
@@ -123,6 +125,6 @@
 ### 0038: Effect Count
 * The amount of Effects the player has
 
-## String Variables
+# String Variables
 ### 0001-0020: Local String Variables
 * String Variables that any map can use, reset with `CE[0062:[P] Map transition]`
