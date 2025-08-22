@@ -44,4 +44,4 @@
 ### Creating an Event that unlocks your Menu Theme
 * Set `V[0034: S. Graphic to Unlock]` to your Menu Theme's ID
 * Add a Call Event that calls `CE[0074:[g] Unlock System graphic]`
-* Add a page
+* Add a page 2 and set the condition to `Switch[200+Menu Theme ID]` (Menu Theme unlock switches start at `V[201:[gU] Default]` and end at `V[300]`)
