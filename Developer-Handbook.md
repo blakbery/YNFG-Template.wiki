@@ -22,7 +22,7 @@
 
 ### 0021: Player is Moving
 * _**!! DO NOT SET THIS MANUALLY !!**_
-* Set to ON when the player is not aligned with a tile and OFF when the player is (Calculated in CE[])
+* Automatically set to ON when the player is not aligned with a tile and OFF when the player is (Calculated in CE[])
 * Check if this switch is OFF before putting the player in a move route
 
 ### 0022: Player in Move Route
@@ -31,8 +31,8 @@
 
 ### 0023: Allow Actions
 * Use `CE[0085:[A] Enable actions]` and `CE[0086:[A] Disable actions]` instead of setting this switch's state
-* Set to ON   in `CE[0085:[A] Enable actions]`
-* Set to OFF  in `CE[0086:[A] Disable actions]`
+* Automatically set to ON in `CE[0085:[A] Enable actions]`
+* Automatically set to OFF  in `CE[0086:[A] Disable actions]`
 
 ### 0024: [A] Wake Up
 * todo
@@ -50,6 +50,18 @@
 ### 0028: Holding Weapon
 * Set to ON in a `CE[0002:[E] Equip]` branch if your Effect can kill NPCs
 
+### 0029: Player is Sitting
+* _**!! DO NOT SET THIS MANUALLY !!**_
+* Automatically set to ON when the player is sitting down (`CE[]`)
+
+### 0029: Player is Climbing
+* _**!! DO NOT SET THIS MANUALLY !!**_
+* Automatically set to ON when the player is climbing on a ladder (`CE[]`)
+
+### 0031-0034: Allow sit from (Direction)
+* Set these switches to ON in the seat event before calling `CE[]` to allow the player to sit from those angles
+* Automatically set to off when standing up from the seat
+
 ## Variables
 ### 0001-0020: Local Variables
 * Variables that any map can use, reset with `CE[0062:[P] Map transition]`
@@ -61,7 +73,7 @@
 * Returns the effect that was previously equipped
 
 ### 0038: Effect to Unlock
-*The value of the Effect you want to unlock, set right before calling `CE[0004:[E] Unlock]`
+* The value of the Effect you want to unlock, set right before calling `CE[0004:[E] Unlock]`
 
 ### 0038: Effect Count
 * The amount of Effects the player has
