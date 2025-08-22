@@ -1,6 +1,9 @@
 ### Creating your Menu Theme's graphic
 * Save the file in `..\System\` and name your file `system_XXX` (replace `XXX` with the ID of your Menu Theme (3, for example)
 
+### Creating your Menu Theme's menubox image
+* Save the file in `..\Picture\` and name your file `menubox_get_XXX` (replace `XXX` with the ID of your Menu Theme)
+
 ### Editing CE[0073:[g] Set System Graphic]
 * Copy the `Conditional Branch: V[0033:System Graphic] == 1` block
 * Paste the block at the end of the list (or whatever numerical order you are following)
