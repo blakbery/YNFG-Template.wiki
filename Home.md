@@ -31,8 +31,8 @@ Effects pre-programmed:
 * Slow down
 * Fly
 * Invisible
-* Attract NPC
-* Repel NPC
+* Move NPC
+* Transform
 * Instructions
 
 Special Maniac's Patch features
