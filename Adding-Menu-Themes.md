@@ -24,6 +24,9 @@
 * Copy the `Border` sections from your system graphic and paste it in the edges of the image
 
 
+### Editing CE[0092:[D] Dev options]
+* Edit V[102:Number of Systems] to the number of Menu Themes are in your fangame
+
 ### Editing CE[0073:[g] Set System Graphic]
 * Copy the `Conditional Branch: V[0033:System Graphic] == 1` block
 * Paste the block at the end of the list (or whatever numerical order you are following)
