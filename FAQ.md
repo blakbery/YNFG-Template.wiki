@@ -4,7 +4,7 @@
 * Change the Maximum Number from `100` to any higher multiple of `2` (e.g. `200`, for 50 more effects)
 
 ### Editing CE[0092:[D] Dev options]
-* Edit V[102:Number of Systems] to the new number of Effects that are in your fangame
+* Edit V[0101:Number of Effects] to the new number of Effects that are in your fangame
 
 ### Editing CE[0004:[E] Unlock]
 * Add a Conditional Branch above `S[V[0041:System Temp 1]] = ON` that checks for if `V[0041:System Temp 1] >= 201`
