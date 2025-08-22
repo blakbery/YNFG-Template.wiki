@@ -66,11 +66,56 @@
 ### 0001-0020: Local Variables
 * Variables that any map can use, reset with `CE[0062:[P] Map transition]`
 
+### 0021: Player X
+* todo
+
+### 0022: < Frame Player X
+* todo
+
+### 0023: Player Y
+* todo
+
+### 0024: < Frame Player Y
+* todo
+
+### 0025: Player Map
+* todo
+
+### 0026: < Frame Player Map
+* todo
+
 ### 0027: Current Effect
 * Returns the currently equipped effect
 
 ### 0028: Last Effect
 * Returns the effect that was previously equipped
+
+### 0029: Player Speed
+* todo
+
+### 0030: Player Screen X (TA)
+* todo
+
+### 0031: Player Screen Y (TA)
+* todo
+
+### 0032: Player Graphic
+* todo
+
+### 0033: System Graphic
+* todo
+
+### 0034: S. Graphic to Unlock
+* todo
+
+### 0035: Player Tile ID
+* todo
+
+### 0036: < Frame Player Tile ID
+* todo
+
+### 0037: Current Mask
+* todo
 
 ### 0038: Effect to Unlock
 * The value of the Effect you want to unlock, set right before calling `CE[0004:[E] Unlock]`
