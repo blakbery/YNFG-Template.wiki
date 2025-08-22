@@ -1,5 +1,6 @@
 ### Creating your Menu Theme's system graphic
 ![Credit: Proton](https://media.discordapp.net/attachments/1086175732163674142/1363448892129284240/image.png?ex=68a98c3b&is=68a83abb&hm=0deac83d0dfb60c71df9c3566c261e7529ee81ea44f591259f4ed700f5283da9&=&format=webp&quality=lossless&width=1551&height=776)
+![Credit: Proton](<img width="160" height="80" alt="image" src="https://github.com/user-attachments/assets/27addb43-4234-419b-8583-e21428fe4fb5" />)
 Thanks to Proton for the guide
 * Create a `160x80` image or copy a `system` image from your `..\System\` folder
 * Using the guide shown above, create your system graphic
