@@ -16,6 +16,7 @@ Effects pre-programmed:
 6. Alt. sight
 7. Small
 8. Slow down
+
 50. Instructions
 
 # Links
