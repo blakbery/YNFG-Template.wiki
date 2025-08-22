@@ -21,8 +21,13 @@
 * Switches that any map can use, reset with `CE[0062:[P] Map transition]`
 
 ### 0021: Player is Moving
-* Set to ON when the player is not aligned with a tile (Calculated in CE[])
 * _**!! DO NOT SET THIS MANUALLY !!**_
+* Set to ON when the player is not aligned with a tile and OFF when the player is (Calculated in CE[])
+* Check if this switch is OFF before putting the player in a move route
+
+### 0021: Player in Move Route
+* Set this to ON if the player is in a move route and OFF when the move route is over (Use Wait For All Movement)
+* Check if this switch is OFF before putting the player in a move route
 
 ## Variables
 ### 0001-0020: Local Variables
