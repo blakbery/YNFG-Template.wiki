@@ -9,7 +9,6 @@
 * Paste the block right above the `Show text` comment
 * Edit the Conditional Branch and change `1` to the ID of your Menu Theme
 * Edit the Show Picture command to your `menubox_get_XXX` image
-
 * Scroll down and copy the `Conditional Branch V[0034:S. Graphic to Unlock] == 1` block
 * Paste the block right above the `Call Event` command
 * Edit the Conditional Branch and change `1` to the ID of your Menu Theme
