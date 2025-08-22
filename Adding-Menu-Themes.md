@@ -40,3 +40,8 @@
 * Edit the Conditional Branch and change `1` to the ID of your Menu Theme
 * Edit the Change System Graphic command to use your Menu Theme's image
 * Edit the Text command to read the name of your Menu Theme (make sure the text is aligned properly!)
+
+### Creating an Event that unlocks your Menu Theme
+* Set `V[0034: S. Graphic to Unlock]` to your Menu Theme's ID
+* Add a Call Event that calls `CE[0074:[g] Unlock System graphic]`
+* Add a page
