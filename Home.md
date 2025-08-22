@@ -8,15 +8,15 @@ This project gives you:
 * 100 Mask slots
 
 Effects pre-programmed:
-1. Instructions
-2. Speed up
-3. Weapon
-4. Nexus warp
-5. Mask select
-6. Light
-7. Alt. sight
-8. Small
-9. Slow down
+1. Speed up
+2. Weapon
+3. Nexus warp
+4. Mask select
+5. Light
+6. Alt. sight
+7. Small
+8. Slow down
+50. Instructions
 
 # Links
 [Progress sheet](https://trello.com/b/HLkeqCdq/ynfg-template)
