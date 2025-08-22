@@ -1,8 +1,11 @@
-### Creating your Menu Theme's graphic
+### Creating your Menu Theme's system graphic
 * Save the file in `..\System\` and name your file `system_XXX` (replace `XXX` with the ID of your Menu Theme (3, for example)
 
 ### Creating your Menu Theme's menubox image
+* Create an image of `224x32` or copy a `menubox_get` image from your `..\Picture\` folder
 * Save the file in `..\Picture\` and name your file `menubox_get_XXX` (replace `XXX` with the ID of your Menu Theme)
+* Copy the `Tiled 32x32` section from your system graphic and paste it all across the image
+* Copy the `Border` sections from your system graphic and paste it in the edges of the image
 
 ### Editing CE[0073:[g] Set System Graphic]
 * Copy the `Conditional Branch: V[0033:System Graphic] == 1` block
