@@ -34,6 +34,22 @@
 * Set to ON   in `CE[0085:[A] Enable actions]`
 * Set to OFF  in `CE[0086:[A] Disable actions]`
 
+### 0024: [A] Wake Up
+* todo
+
+### 0025: is Player Dreaming?
+* todo
+
+### 0026: [A] Stop All Movement
+* Set to ON to disable all movement
+* Set to OFF to enable all movement
+
+### 0027: Enable Alt. Sight
+* Set to ON in a `CE[0002:[E] Equip]` branch if your Effect has Alt. Sight
+
+### 0028: Holding Weapon
+* Set to ON in a `CE[0002:[E] Equip]` branch if your Effect can kill NPCs
+
 ## Variables
 ### 0001-0020: Local Variables
 * Variables that any map can use, reset with `CE[0062:[P] Map transition]`
