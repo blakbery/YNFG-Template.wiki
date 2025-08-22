@@ -17,8 +17,8 @@ Thanks to Proton for the guide
 ### Creating your Menu Theme's menubox_preview image
 <img alt="menubox_preview_guide" src="https://github.com/user-attachments/assets/dbcd37aa-a6e2-46a1-a020-31aaf72264b2" />
 
-* Create a `224x32` image or copy a `menubox_get` image from your `..\Picture\` folder
-* Save the file in `..\Picture\` and name your file `menubox_get_XXX` (replace `XXX` with the ID of your Menu Theme)
+* Create a `32x32` image or copy a `menubox_preview` image from your `..\Picture\` folder
+* Save the file in `..\Picture\` and name your file `menubox_preview_XXX` (replace `XXX` with the ID of your Menu Theme)
 * Copy the `Tiled 32x32` section from your system graphic and paste it all across the image
 * Copy the `Border` sections from your system graphic and paste it in the edges of the image
 
