@@ -25,9 +25,14 @@
 * Set to ON when the player is not aligned with a tile and OFF when the player is (Calculated in CE[])
 * Check if this switch is OFF before putting the player in a move route
 
-### 0021: Player in Move Route
+### 0022: Player in Move Route
 * Set this to ON if the player is in a move route and OFF when the move route is over (Use Wait For All Movement)
 * Check if this switch is OFF before putting the player in a move route
+
+### 0023: Allow Actions
+* Use `CE[0085:[A] Enable actions]` and `CE[0086:[A] Disable actions]` instead of setting this switch's state
+* Set to ON   in `CE[0085:[A] Enable actions]`
+* Set to OFF  in `CE[0086:[A] Disable actions]`
 
 ## Variables
 ### 0001-0020: Local Variables
