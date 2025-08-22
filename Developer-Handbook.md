@@ -10,7 +10,19 @@ Called every time an Effect is equipped, right before `CE[0002:[E] Equip]`
 Unlocks an based on the value of `V[0038:Effect to Unlock]`
 
 # Switches
+## 0001 - 0020: Local Switches
+Switches that any map can use, reset with CE[0062:Map transition]
 
 # Variables
+## 0001 - 0020: Local Variables
+Variables that any map can use, reset with CE[0062:Map transition]
+
+## 0027: Current Effect
+Returns the currently equipped effect
+
+## 0028: Last Effect
+Returns the effect that was previously equipped
 
 # String Variables
+## 0001 - 0020: Local String Variables
+String Variables that any map can use, reset with CE[0062:Map transition]
