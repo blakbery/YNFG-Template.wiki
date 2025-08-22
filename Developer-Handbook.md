@@ -22,7 +22,7 @@
 
 ### 0021: Player is Moving
 * Set to ON when the player is not aligned with a tile (Calculated in CE[])
-* **!! DO NOT SET THIS MANUALLY !!**
+* _**!! DO NOT SET THIS MANUALLY !!**_
 
 ## Variables
 ### 0001-0020: Local Variables
