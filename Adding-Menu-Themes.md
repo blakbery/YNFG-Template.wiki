@@ -1,5 +1,5 @@
 ### Creating your Menu Theme's system graphic
-<img width="1280" height="640" alt="proton_guide" src="https://github.com/user-attachments/assets/3b3104a2-8a89-4a10-b66d-7af635c38b86" />
+<img alt="proton_guide" src="https://github.com/user-attachments/assets/3b3104a2-8a89-4a10-b66d-7af635c38b86" />
 Thanks to Proton for the guide
 * Create a `160x80` image or copy a `system` image from your `..\System\` folder
 * Using the guide shown above, create your system graphic
