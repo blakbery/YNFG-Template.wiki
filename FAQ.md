@@ -21,9 +21,3 @@
 
 ## Menu Themes
 todo
-
-## Masks
-todo
-
-## Wallpapers
-todo
