@@ -3,9 +3,21 @@ This is an introduction
 
 # What does this give me out of the box?
 This project gives you:
+* 20 Local switches/variables
 * 50 Effect slots (with some pre-programmed effects!)
 * 100 Menu Theme slots
 * 100 Mask slots
+* Easy to use unlockers for Effects, Masks and Menu Themes
+* Map transition logic
+* Footstep tracker
+* Playtime tracker
+* Map entered tracker
+* Player Speed manager
+* Player Graphic manager
+* NPC kill and money logic
+* Stair/Corner logic
+* Chairs/Benches logic
+
 
 Effects pre-programmed:
 * Speed up
@@ -18,6 +30,10 @@ Effects pre-programmed:
 * Slow down
 * Fly
 * Instructions
+
+Special Maniac's Patch features
+* 20 Local string variables
+* Get OS date/time
 
 # Links
 [Progress sheet](https://trello.com/b/HLkeqCdq/ynfg-template)
