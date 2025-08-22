@@ -1,13 +1,17 @@
 ## Common Events
 ### 0002: [E] Equip
 Equips an effect based on the value of `V[0027:Current Effect]`
-Called every time an Effect is equipped, can be manually called too
+Called every time an Effect is equipped, can be manually called to force the player to equip an Effect
 
 ### 0003: [E] Pre-Equip
 Called every time an Effect is equipped, right before `CE[0002:[E] Equip]`
 
 ### 0004: [E] Unlock
 Unlocks an based on the value of `V[0038:Effect to Unlock]`
+
+### 0005: [E] Count
+Counts number of Effects the player has and stores it in `V[0039:Effect Count]`
+Called every time the player is granted an Effect
 
 ## Switches
 ### 0001 - 0020: Local Switches
@@ -25,6 +29,9 @@ Returns the effect that was previously equipped
 
 ### 0038: Effect to Unlock
 The value of the Effect you want to unlock, set right before calling `CE[0004:[E] Unlock]`
+
+### 0038: Effect Count
+The amount of Effects the player has
 
 ## String Variables
 ### 0001 - 0020: Local String Variables
