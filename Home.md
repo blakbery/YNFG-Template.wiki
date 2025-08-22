@@ -16,6 +16,7 @@ Effects pre-programmed:
 * Alt. sight
 * Small
 * Slow down
+* Fly
 * Instructions
 
 # Links
