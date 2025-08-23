@@ -20,10 +20,16 @@
 
 ## [A] Actions
 ### 0082: [A] NPC kill
+* _**!! DO NOT EDIT THE `Control Variables` COMMAND, IT MAY BREAK IF YOU DO NOT HAVE MANIACS PATCH!!**_
 * Call when an NPC is interacted with while `V[0028:Holding Weapon]` is ON
 
 ### 0083: [A] Drop money
-* Called after CE[0082: [A] NPC kill]
+* Gives the player money (1/8 chance by default)
+* Called after `CE[0082: [A] NPC kill]`
+
+### 0084: [A] Select mask
+* Changes V[0037: Current Mask] and the equips associated Mask
+* Called when using the Mask select Effect action
 
 # Switches
 ### 0001-0020: Local Switches
