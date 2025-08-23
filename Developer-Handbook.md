@@ -24,6 +24,7 @@
 * Call when an NPC is interacted with while `V[0028:Holding Weapon]` is ON
 
 ### 0083: [A] Drop money
+* _**!! DO NOT EDIT THE `Show Animation` COMMAND, IT MAY BREAK IF YOU DO NOT HAVE MANIACS PATCH!!**_
 * Gives the player money (1/8 chance by default)
 * Called after `CE[0082: [A] NPC kill]`
 
