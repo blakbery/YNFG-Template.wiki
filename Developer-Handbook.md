@@ -18,6 +18,13 @@
 ### 0011-0050: [e] Effect CEs
 * Called every time the respective switch is enabled
 
+## [A] Actions
+### 0082: [A] NPC kill
+* Call when an NPC is interacted with while `V[0028:Holding Weapon]` is ON
+
+### 0083: [A] Drop money
+* Called after CE[0082: [A] NPC kill]
+
 # Switches
 ### 0001-0020: Local Switches
 * Switches that any map can use, reset with `CE[0062:[P] Map transition]`
