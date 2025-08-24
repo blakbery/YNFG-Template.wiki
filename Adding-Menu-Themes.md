@@ -42,7 +42,8 @@
 * Paste the block right above the `Call Event` command
 * Edit the Conditional Branch and change `1` to the ID of your Menu Theme
 * Edit the Change System Graphic command to use your Menu Theme's image
-* Edit the Text command to read the name of your Menu Theme (make sure the text is aligned properly!)
+* go to https://ko-4.club/guide/ynfg/textcenter and follow the steps
+* Edit the Text command to read the name of your Menu Theme on the second line
 
 ### Creating an Event that unlocks your Menu Theme
 * Set `V[0034: S. Graphic to Unlock]` to your Menu Theme's ID
