@@ -61,10 +61,10 @@
 * Set to OFF to enable all movement
 
 ### 0027: Enable Alt. Sight
-* Set to ON in a `CE[0002:[E] Equip]` branch if your Effect has Alt. Sight
+* Set to ON in a `CE[0002:[E] Equip]` branch if your Effect allows the player toAlt. Sight
 
 ### 0028: Holding Weapon
-* Set to ON in a `CE[0002:[E] Equip]` branch if your Effect can kill NPCs
+* Set to ON in a `CE[0002:[E] Equip]` branch if your Effect allows the player to kill NPCs
 
 ### 0029: Player is Sitting
 * _**!! DO NOT SET THIS MANUALLY !!**_
@@ -77,6 +77,13 @@
 ### 0031-0034: Allow sit from (Direction)
 * Set these switches to ON in the seat event before calling `CE[]` to allow the player to sit from those angles
 * Automatically set to off when standing up from the seat
+
+### 0035: Player Can Fly
+* Set to ON in a `CE[0002:[E] Equip]` branch if your Effect allows the player to fly
+
+### 0035: Player is Invisible
+* Used by chaser NPCs to check if they can "see" the player
+* Set to ON in a `CE[0002:[E] Equip]` branch if your Effect allows the player to hide from chasers
 
 # Variables
 ### 0001-0020: Local Variables
@@ -138,6 +145,9 @@
 
 ### 0038: Effect Count
 * The amount of Effects the player has
+
+### 0083-0086: Local Effect Vars
+* Variables that any Effect can use, reset with `CE[0002:[E] Equip]`
 
 # String Variables
 ### 0001-0020: Local String Variables
