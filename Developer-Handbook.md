@@ -20,16 +20,14 @@
 
 ## [A] Actions
 ### 0082: [A] NPC kill
-* _**!! DO NOT EDIT THE `Control Variables` COMMAND, IT MAY BREAK IF YOU DO NOT HAVE MANIACS PATCH!!**_
 * Call when an NPC is interacted with while `V[0028:Holding Weapon]` is ON
 
 ### 0083: [A] Drop money
-* _**!! DO NOT EDIT THE `Show Animation` COMMAND, IT MAY BREAK IF YOU DO NOT HAVE MANIACS PATCH!!**_
 * Gives the player money (1/8 chance by default)
-* Called after `CE[0082: [A] NPC kill]`
+* Called after `CE[0082:[A] NPC kill]`
 
 ### 0084: [A] Select mask
-* Changes V[0037: Current Mask] and the equips associated Mask
+* Changes `V[0037:Current Mask]` and the equips associated Mask
 * Called when using the Mask select Effect action
 
 # Switches
@@ -38,7 +36,7 @@
 
 ### 0021: Player is Moving
 * _**!! DO NOT SET THIS MANUALLY !!**_
-* Automatically set to ON when the player is not aligned with a tile and OFF when the player is (Calculated in CE[])
+* Automatically set to ON when the player is not aligned with a tile and OFF when the player is (Calculated in CE[0065:[P] Check tile aligned])
 * Check if this switch is OFF before putting the player in a move route
 
 ### 0022: Player in Move Route
@@ -163,3 +161,16 @@
 ### 0031: < Frame Player Map Name
 * Returns the name of the previous map
 * Automatically set whenever a map is entered `CE[0063:[P] Map entered]`
+
+# Code Guidelines
+## Event Commands
+### Preventing Set Move Route Softlocks `CE[0292]`
+Set Move Route is notorious for causing softlocks, by following these rules you can prevent most easy softlocks that it can cause.
+1. Only run your command if `S[0021:Player is Moving]` and `S[0022:Player in Move Route]` are both OFF
+2. Set `S[0022:Player in Move Route]` to ON
+3. Run whatever Set Move Routes you need to
+4. Below your Set Move Routes, place a Wait for All Movement
+5. Finally, Set `S[0022:Player in Move Route]` to OFF
+
+### Comments
+todo
