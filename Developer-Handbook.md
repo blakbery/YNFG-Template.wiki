@@ -164,7 +164,7 @@
 
 # Code Guidelines
 ## Event Commands
-### Preventing Set Move Route Softlocks `CE[0292]`
+### Preventing Set Move Route Softlocks (`CE[0292]`)
 Set Move Route is notorious for causing softlocks, by following these rules you can prevent most easy softlocks that it can cause.
 1. Only run your command if `S[0021:Player is Moving]` and `S[0022:Player in Move Route]` are both OFF
 2. Set `S[0022:Player in Move Route]` to ON
