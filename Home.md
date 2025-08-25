@@ -6,7 +6,6 @@ This project gives you:
 * 20 Local switches/variables
 * 50 Effect slots (with some pre-programmed effects!) S[151] - S[200]`
 * 100 Menu Theme slots `S[201] - S[300]`
-* 9999 Wallpaper slots `Actor[0003]`
 * 9999 Mask slots `Actor[0004]`
 * Easy to use unlockers for Effects, Masks and Menu Themes
 * Map transition logic
