@@ -152,3 +152,14 @@
 # String Variables
 ### 0001-0020: Local String Variables
 * String Variables that any map can use, reset with `CE[0062:[P] Map transition]`
+
+### 0021-0030: System Temp Strings
+* String Variables that system CEs use
+
+### 0031: Player Map Name
+* Returns the name of the current map
+* Automatically set whenever a map is entered `CE[0063:[P] Map entered]`
+
+### 0031: < Frame Player Map Name
+* Returns the name of the previous map
+* Automatically set whenever a map is entered `CE[0063:[P] Map entered]`
