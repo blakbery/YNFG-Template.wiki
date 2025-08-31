@@ -79,9 +79,51 @@
 ### 0035: Player Can Fly
 * Set to ON in a `CE[0002:[E] Equip]` branch if your Effect allows the player to fly
 
-### 0035: Player is Invisible
+### 0036: Player is Invisible
 * Used by chaser NPCs to check if they can "see" the player
 * Set to ON in a `CE[0002:[E] Equip]` branch if your Effect allows the player to hide from chasers
+
+### 0037: Attract NPC
+* todo
+
+### 0038: Repel NPC
+* todo
+
+### 0039: World is Dark
+* todo
+
+### 0041: Player is Sprinting
+* todo
+
+### 0042: Just Toggled Sprint
+* todo
+
+### 0043: Just Unlocked Wallpaper
+* todo
+
+### 0044-0050: Just Unlocked ---
+* todo
+
+### 0051: Change Effect
+* todo
+
+### 0052: Use Instructions
+* todo
+
+### 0053: Wakeup Animation
+* todo
+
+### 0101: Let Player Sprint?
+* todo
+
+### 0102: Use Custom Menu?
+* todo
+
+### 0103: Using Maniacs Patch?
+* todo
+
+### 0104: Disable Notifications
+* todo
 
 # Variables
 ### 0001-0020: Local Variables
@@ -146,6 +188,9 @@
 
 ### 0083-0086: Local Effect Vars
 * Variables that any Effect can use, reset with `CE[0002:[E] Equip]`
+
+### 0090: Per Dream Random Var
+* Variable that is automatically set to 0-255 everytime `CE[0123:[G] Sleep]` is called
 
 # String Variables
 ### 0001-0020: Local String Variables
