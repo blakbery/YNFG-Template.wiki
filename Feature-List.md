@@ -1,7 +1,10 @@
 # Effects
-1. Speed up (Bike, Yume Nikki)
-2. Weapon (Knife, Yume Nikki)
-3. Nexus warp (Eye Palm, Yume Nikki)
+1. Speed up
+(Bike, Yume Nikki)
+2. Weapon
+(Knife, Yume Nikki)
+3. Nexus warp
+(Eye Palm, Yume Nikki)
 4. Mask select (Visage, Collective Unconscious)
 5. Light (Lantern, Yume Nikki)
 6. Alt. sight (Spectral, Collective Unconscious)
