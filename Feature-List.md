@@ -35,3 +35,13 @@
 * Vending Machine
 * Map Transition
 * Force Equip Effect
+
+# Map Templates
+* Bedroom
+* Balcony
+* Dream Bedroom
+* Dream Balcony
+* Nexus
+* Looping World
+* Non-looping World
+* Dark World
