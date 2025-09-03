@@ -15,3 +15,12 @@
 14. Mix Half 1
 15. Mix Half 2
 16. Marker - (Tissue, Yume 2kki)
+
+# Menu themes
+1. Default - black bg with white outline and text
+1. Red - black bg with red outline and text
+
+# Masks
+1. 1 - Gradient
+2. 2 - Gradient
+3. 3 - Gradient
