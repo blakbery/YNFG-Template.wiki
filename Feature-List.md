@@ -24,3 +24,14 @@
 1. 1 - Gradient
 2. 2 - Gradient
 3. 3 - Gradient
+
+# Event Templates
+* NPC
+* Chaser
+* Stairs
+* Slopes
+* Ladders
+* Boat
+* Vending Machine
+* Map Transition
+* Force Equip Effect
